@@ -1,0 +1,21 @@
+[[package]]
+name = "requests"
+version = "2.31.0"
+description = "Synthetic fixture"
+optional = false
+python-versions = ">=3.8"
+files = [
+    {file = "requests-2.31.0.whl", hash = "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+]
+[package.dependencies]
+urllib3 = ">=1.21.1,<3"
+[package.extras]
+security = ["certifi"]
+
+[[package]]
+name = "urllib3"
+version = "2.1.0"
+description = "Synthetic fixture"
+optional = false
+python-versions = ">=3.8"
+license = "MIT"

@@ -1,0 +1,9 @@
+{
+  "_meta": {"hash": {"sha256": "synthetic"}, "pipfile-spec": 6},
+  "default": {
+    "requests": {"version": "==2.31.0", "hashes": ["sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"], "license": "Apache-2.0"},
+    "urllib3": {"version": "==2.1.0", "hashes": ["sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"]},
+    "demo-git": {"git": "https://example.invalid/acme/demo.git", "ref": "deadbeef"}
+  },
+  "develop": {}
+}

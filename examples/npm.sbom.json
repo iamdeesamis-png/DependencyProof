@@ -1,0 +1,92 @@
+{
+  "schema": "DependencyProofSBOM/1",
+  "project": {
+    "name": "synthetic-javascript"
+  },
+  "source": {
+    "lockfile_format": "package-lock.json",
+    "sha256": "12daa2afc4b3c579d4dcdad4d064eeb9c8f47c1372f73f4824c37cf1d150c107"
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "lodash",
+      "normalized_name": "lodash",
+      "version": "4.17.21",
+      "purl": "pkg:generic/lodash@4.17.21",
+      "source_lockfile": "package-lock.json",
+      "hashes": [
+        {
+          "algorithm": "sha512",
+          "digest": "abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab"
+        }
+      ],
+      "license": "MIT",
+      "license_evidence": "DECLARED",
+      "pinned": true,
+      "floating": false,
+      "git_dependency": false,
+      "url_dependency": false,
+      "metadata": {
+        "resolved_present": true,
+        "resolved_remote": true,
+        "dev": false,
+        "optional": false
+      }
+    },
+    {
+      "type": "library",
+      "name": "@scope/core",
+      "normalized_name": "@scope/core",
+      "version": "1.2.3",
+      "purl": "pkg:generic/@scope/core@1.2.3",
+      "source_lockfile": "package-lock.json",
+      "hashes": [
+        {
+          "algorithm": "sha512",
+          "digest": "abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab"
+        }
+      ],
+      "license": null,
+      "license_evidence": "NOT_PROVIDED",
+      "pinned": true,
+      "floating": false,
+      "git_dependency": false,
+      "url_dependency": false,
+      "metadata": {
+        "resolved_present": true,
+        "resolved_remote": true,
+        "dev": false,
+        "optional": false
+      }
+    },
+    {
+      "type": "library",
+      "name": "git-lib",
+      "normalized_name": "git-lib",
+      "version": "0.1.0",
+      "purl": "pkg:generic/git-lib@0.1.0",
+      "source_lockfile": "package-lock.json",
+      "hashes": [],
+      "license": null,
+      "license_evidence": "NOT_PROVIDED",
+      "pinned": true,
+      "floating": false,
+      "git_dependency": true,
+      "url_dependency": false,
+      "metadata": {
+        "resolved_present": true,
+        "resolved_remote": false,
+        "dev": false,
+        "optional": false
+      }
+    }
+  ],
+  "analysis": {
+    "conflicts": [],
+    "duplicates": [],
+    "conflict_count": 0,
+    "duplicate_count": 0
+  },
+  "content_sha256": "79762d85439a4b522dc6b55466c2eed1ca3f3cf5ead8fd1070ef332178fb38de"
+}

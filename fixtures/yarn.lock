@@ -1,0 +1,11 @@
+# synthetic yarn lock fixture
+lodash@^4.17.21:
+  version "4.17.21"
+  resolved "https://registry.example.invalid/lodash-4.17.21.tgz"
+  integrity sha512-q6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urqw==
+  license "MIT"
+
+"@scope/core@^1.2.0":
+  version "1.2.3"
+  resolved "https://registry.example.invalid/core-1.2.3.tgz"
+  integrity sha512-q6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6urqw==

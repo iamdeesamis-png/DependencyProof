@@ -1,0 +1,109 @@
+{
+  "schema": "DependencyProofSBOM/1",
+  "project": {
+    "name": "synthetic-python"
+  },
+  "source": {
+    "lockfile_format": "requirements.txt",
+    "sha256": "5876469f100c8808c7a99703385c2df79cc64f5e07e87eda47a54566ef0a9b6f"
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "requests",
+      "normalized_name": "requests",
+      "version": "2.31.0",
+      "purl": "pkg:generic/requests@2.31.0",
+      "source_lockfile": "requirements.txt",
+      "hashes": [
+        {
+          "algorithm": "sha256",
+          "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "license": null,
+      "license_evidence": "NOT_PROVIDED",
+      "pinned": true,
+      "floating": false,
+      "git_dependency": false,
+      "url_dependency": false,
+      "metadata": {
+        "line": 1,
+        "specifier": "==2.31.0",
+        "marker": ""
+      }
+    },
+    {
+      "type": "library",
+      "name": "urllib3",
+      "normalized_name": "urllib3",
+      "version": "2.1.0",
+      "purl": "pkg:generic/urllib3@2.1.0",
+      "source_lockfile": "requirements.txt",
+      "hashes": [
+        {
+          "algorithm": "sha256",
+          "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      ],
+      "license": null,
+      "license_evidence": "NOT_PROVIDED",
+      "pinned": true,
+      "floating": false,
+      "git_dependency": false,
+      "url_dependency": false,
+      "metadata": {
+        "line": 2,
+        "specifier": "==2.1.0",
+        "marker": ""
+      }
+    },
+    {
+      "type": "library",
+      "name": "demo-floating",
+      "normalized_name": "demo-floating",
+      "version": ">=1.0",
+      "purl": "pkg:generic/demo-floating@>=1.0",
+      "source_lockfile": "requirements.txt",
+      "hashes": [],
+      "license": null,
+      "license_evidence": "NOT_PROVIDED",
+      "pinned": false,
+      "floating": true,
+      "git_dependency": false,
+      "url_dependency": false,
+      "metadata": {
+        "line": 3,
+        "specifier": ">=1.0",
+        "marker": ""
+      }
+    },
+    {
+      "type": "library",
+      "name": "demo-git",
+      "normalized_name": "demo-git",
+      "version": "DIRECT-URL",
+      "purl": "pkg:generic/demo-git@DIRECT-URL",
+      "source_lockfile": "requirements.txt",
+      "hashes": [],
+      "license": null,
+      "license_evidence": "NOT_PROVIDED",
+      "pinned": false,
+      "floating": true,
+      "git_dependency": true,
+      "url_dependency": true,
+      "metadata": {
+        "line": 4,
+        "marker": "",
+        "source_reference_present": true
+      }
+    }
+  ],
+  "analysis": {
+    "conflicts": [],
+    "duplicates": [],
+    "conflict_count": 0,
+    "duplicate_count": 0
+  },
+  "content_sha256": "8f352b1928d25e84a45682b07ce3598b00716bc7d67a7cfa1aab13b8d9c954f0"
+}

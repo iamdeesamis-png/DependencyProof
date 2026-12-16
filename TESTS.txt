@@ -1,0 +1,49 @@
+test_advisory_fixed_version_not_hit (test_dependencyproof.DependencyProofTests.test_advisory_fixed_version_not_hit) ... ok
+test_advisory_hit (test_dependencyproof.DependencyProofTests.test_advisory_hit) ... ok
+test_advisory_malformed_rejected (test_dependencyproof.DependencyProofTests.test_advisory_malformed_rejected) ... ok
+test_apkproof_readonly_reference (test_dependencyproof.DependencyProofTests.test_apkproof_readonly_reference) ... ok
+test_audit_chain_tamper (test_dependencyproof.DependencyProofTests.test_audit_chain_tamper) ... ok
+test_cli_diff (test_dependencyproof.DependencyProofTests.test_cli_diff) ... ok
+test_cli_evidence_report (test_dependencyproof.DependencyProofTests.test_cli_evidence_report) ... ok
+test_cli_import_apkproof (test_dependencyproof.DependencyProofTests.test_cli_import_apkproof) ... ok
+test_cli_import_signproof (test_dependencyproof.DependencyProofTests.test_cli_import_signproof) ... ok
+test_cli_sbom_and_validation (test_dependencyproof.DependencyProofTests.test_cli_sbom_and_validation) ... ok
+test_direct_npm_url_dependency_flagged (test_dependencyproof.DependencyProofTests.test_direct_npm_url_dependency_flagged) ... ok
+test_direct_url_not_retained (test_dependencyproof.DependencyProofTests.test_direct_url_not_retained) ... ok
+test_duplicate_conflict_detection (test_dependencyproof.DependencyProofTests.test_duplicate_conflict_detection) ... ok
+test_evidence_report_and_tamper (test_dependencyproof.DependencyProofTests.test_evidence_report_and_tamper) ... ok
+test_evidence_report_hash_chained (test_dependencyproof.DependencyProofTests.test_evidence_report_hash_chained) ... ok
+test_fuzz_lockfile_json (test_dependencyproof.DependencyProofTests.test_fuzz_lockfile_json) ... ok
+test_fuzz_sbom_types (test_dependencyproof.DependencyProofTests.test_fuzz_sbom_types) ... ok
+test_hash_match_pass (test_dependencyproof.DependencyProofTests.test_hash_match_pass) ... ok
+test_hash_mismatch_detected (test_dependencyproof.DependencyProofTests.test_hash_mismatch_detected) ... ok
+test_hash_missing_detected (test_dependencyproof.DependencyProofTests.test_hash_missing_detected) ... ok
+test_invalid_sri_ignored_fail_closed (test_dependencyproof.DependencyProofTests.test_invalid_sri_ignored_fail_closed) ... ok
+test_license_evidence_capture (test_dependencyproof.DependencyProofTests.test_license_evidence_capture) ... ok
+test_malformed_package_json (test_dependencyproof.DependencyProofTests.test_malformed_package_json) ... ok
+test_malformed_poetry (test_dependencyproof.DependencyProofTests.test_malformed_poetry) ... ok
+test_malformed_requirements (test_dependencyproof.DependencyProofTests.test_malformed_requirements) ... ok
+test_malformed_yarn (test_dependencyproof.DependencyProofTests.test_malformed_yarn) ... ok
+test_npm_sri_digest_length_validated (test_dependencyproof.DependencyProofTests.test_npm_sri_digest_length_validated) ... ok
+test_parse_package_lock_legacy_nested (test_dependencyproof.DependencyProofTests.test_parse_package_lock_legacy_nested) ... ok
+test_parse_package_lock_v3 (test_dependencyproof.DependencyProofTests.test_parse_package_lock_v3) ... ok
+test_parse_pipfile_lock (test_dependencyproof.DependencyProofTests.test_parse_pipfile_lock) ... ok
+test_parse_poetry_lock (test_dependencyproof.DependencyProofTests.test_parse_poetry_lock) ... ok
+test_parse_requirements (test_dependencyproof.DependencyProofTests.test_parse_requirements) ... ok
+test_parse_yarn_lock (test_dependencyproof.DependencyProofTests.test_parse_yarn_lock) ... ok
+test_policy_blocks_conflicting_versions (test_dependencyproof.DependencyProofTests.test_policy_blocks_conflicting_versions) ... ok
+test_policy_flags_floating_git_url (test_dependencyproof.DependencyProofTests.test_policy_flags_floating_git_url) ... ok
+test_redaction (test_dependencyproof.DependencyProofTests.test_redaction) ... ok
+test_registry_tarball_not_misclassified_as_direct_url (test_dependencyproof.DependencyProofTests.test_registry_tarball_not_misclassified_as_direct_url) ... ok
+test_sbom_generate_validate (test_dependencyproof.DependencyProofTests.test_sbom_generate_validate) ... ok
+test_sbom_tamper_detected (test_dependencyproof.DependencyProofTests.test_sbom_tamper_detected) ... ok
+test_signproof_malformed_rejected (test_dependencyproof.DependencyProofTests.test_signproof_malformed_rejected) ... ok
+test_signproof_readonly_reference (test_dependencyproof.DependencyProofTests.test_signproof_readonly_reference) ... ok
+test_unexpected_add_remove_detected (test_dependencyproof.DependencyProofTests.test_unexpected_add_remove_detected) ... ok
+test_version_drift_detected (test_dependencyproof.DependencyProofTests.test_version_drift_detected) ... ok
+test_yarn_registry_tarball_not_direct_url (test_dependencyproof.DependencyProofTests.test_yarn_registry_tarball_not_direct_url) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.731s
+
+OK
